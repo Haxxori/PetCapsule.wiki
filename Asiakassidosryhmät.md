@@ -1,3 +1,3 @@
 Tänne kasataan asiakassidosryhmät.
 
-![](https://www.lucidchart.com/documents/view/357aea30-31c3-4086-bcf2-18dd12fce6ad)
+![](https://www.lucidchart.com/publicSegments/view/a8e5b8dd-8d35-4110-a574-a0353d1eaa4f/image.png)
