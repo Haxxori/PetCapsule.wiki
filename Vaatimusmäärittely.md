@@ -93,9 +93,15 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](asiakasprofiili1)
-  * [Linkki asiakasprofiiliin 2](asiakasprofiili2)
-  * [Linkki asiakasprofiiliin 3](asiakasprofiili3)
+  * [Linkki asiakasprofiiliin 1](asiakasprofiili 1)
+  * [Linkki asiakasprofiiliin 2](asiakasprofiili 2)
+  * [Linkki asiakasprofiiliin 3](asiakasprofiili 3)
+  * [Linkki asiakasprofiiliin 4](asiakasprofiili 4)
+  * [Linkki asiakasprofiiliin 5](asiakasprofiili 5)
+  * [Linkki asiakasprofiiliin 6](asiakasprofiili 6)
+  * [Linkki asiakasprofiiliin 7](asiakasprofiili 7)
+  * [Linkki asiakasprofiiliin 8](asiakasprofiili 8)
+  * [Linkki asiakasprofiiliin 9](asiakasprofiili 9)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
