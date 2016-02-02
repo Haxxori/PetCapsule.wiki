@@ -9,10 +9,9 @@ http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
 Kiitokset alkuperäisen tekijöille!
 
 
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## KÄYTTÖTAPAUS Videopuhelun muodostaminen 1
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Käyttäjä muodostaa videopuhelun kännykkä appin kautta
 
 ## Kuva
 
@@ -20,16 +19,16 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 Alkuperäinen lähde: wikipedia.org
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	Timo hentunen.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 2.2.2016 / Versio1
+  * Prosessi	Videopuhelun luonti.
+  
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
+  * rooli 1	Käyttäjä	Luku- ja kirjoitusoikeudet
+  * rooli 2	Vastaanottaja	Luku- ja kirjoitusoikeudet
   * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
