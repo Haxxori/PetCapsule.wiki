@@ -6,50 +6,50 @@ tv:NarsuMan
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## Petcapsule-palvelun vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 1.0
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
-
+Tämän dokumentin omistaa ryhmä B1, eli Timo Hentunen, Vili-Akseli Jetsu ja Markus Hänninen
 
 
 ## Sisältö
 
-Sisällysluettelo ?
+Sisällysluettelo tulee päivittymään projektin edetessä
 
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
+  * Tämän dokumentin tavoitteena on on toimia vaatimusmäärittelynä Petcapsule-laitteistolle 
   * Mihin se liittyy ? 
   * Tärkeätä tietää
-  * Oleellista lukijalle ?
+  * On oleellista ymmärtää, että vaatimusmäärittely-dokumentti tulee muuttumaan työn edetessä
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * Mitä määritetyltä palvelulta odotetaan? Petcapsule-järjestelmä takaa asiakkaalle mahdollisuuden seurailla rakkaan lemmikkinsä tekemisiä, vaikkei itse pystyisikään olemaan paikalla. Lisälaitteiden avulla mahdollistetaan myös esimerkiksi herkkujen antaminen ja kaksisuuntaiset videopuhelut.
+* Potentiaalisia tilaajia ovat lähes kaikki lemmikkien omistajat, hamsterista hirveen. Erityinen kohderyhmä on paljon matkustelevat ja ihmiset jotka eivät syystä tai toisesta pysty olemaan eläinystäviensä kanssa.  
+* Jamppa K. Ukka on joutunut olemaan vuodepotilaana jo jonkin aikaa. Petcapsule-järjestelmän ansiosta hän kykenee olemaan yhteydessä fretteihinsä. Niiden seikkailuiden seuraaminen kannettavalta tietokoneelta piristää hänen myrkytyksestä johtuvaa sairausaikaansa.
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
+  * Petcapsule Oy, yhteyshenkilönä Narsuman
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * BeeOne
+  * Timo Hentunen, Vili-Akseli Jetsu ja Markus Hänninen
 
 ### Aikataulu
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
+  * Projektin suunnittelu on tarkoitus toteuttaa kevään 2016 aikana
   * Kannattaa viedä osaksi projektisuunnitelmaa ?
 
 | Etappi | Alkaa | Loppuu | | | 
@@ -64,21 +64,19 @@ Sisällysluettelo ?
 
 ### Sidosryhmät (Stakeholders)
 
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
+* Sidosryhmiä ovat asiakkaat, rahoittajat, tuottajat, ohjelmoijat, mahdolliset hyökkääjät, mainostavat henkilöt ja Petcapsule yrittäjät, jotka tarjoavat palveluita asiakkaille, sekä jakelijat
 
-Sidosryhmät (esimerkkejä)
 
-* [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
+
+* Asiakkaat (lemmikin omistajat)
+* Eläintensuojelujärjestöt (puolesta vai vastaan)
+* Kilpailijat (mahdolliset palkatut hyökkääjät)
+* Rahoittajina eläinkauppaketjut, suuret operaattorit, pankit (Joukkorahoitus(?))
+* Laitteiston tuotanto tullaan ulkoistamaan halpatuotantomaahan (kokoonpano jossain muualla, ettei tule made in China)
+* Ohjelmoijat, jotka huolehtivat järjestelmän toiminnasta
+* Eläinpiireissä vaikutusvaltaiset ihmiset (uhka/mahdollisuus? potentiaalinen mainosarvo)
+* Petcapsule yrittäjät, jotka huolehtivat asiakkaiden eläimistä eräänlaisissa eläinhotelleissa
+* Jakelijoina voisi toimia eläinkauppaketjut ja mahdollisesti yhteistyökumppani-operaattorit
 
 Tunnistetut asiakasprofiilit 
 
@@ -97,8 +95,9 @@ Tunnistetut asiakasprofiilit
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](https://camo.githubusercontent.com/5167eca6b9434ab4f141c80cae1886933156771b/68747470733a2f2f7777772e6c7563696463686172742e636f6d2f7075626c69635365676d656e74732f766965772f61386535623864642d386433352d343131302d613537342d6130333533643165616134662f696d6167652e706e67)
 
+* [Sidosryhmäkartta](https://github.com/Haxxori/PetCapsule/wiki/Asiakassidosryhm%C3%A4t)
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
