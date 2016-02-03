@@ -11,62 +11,50 @@ Kiitokset alkuperäisen tekijöille!
 
 ## KÄYTTÖTAPAUS HÄKIN VALVONTA 1
 
-Käyttötapauksen tavoitteena on tutkia häkin valvontaa hieman eri tilanteissa. Ensimmäin käyttötapakuvaus perustuu sensoreilta saapuvan datan perusteella muodostettavaan videoyhteyteen omistajalle. 
+Käyttötapauksen tavoitteena on tutkia häkin valvontaa hieman eri tilanteissa. Ensimmäinen käyttötapakuvaus perustuu sensoreilta saapuvan datan perusteella muodostettavaan videoyhteyteen omistajalle. 
 
-## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
 
-Alkuperäinen lähde: wikipedia.org
+###Laatija	Markus Hänninen
 
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 03.02.2016. Versio 1.0
+  * Prosessi on osa häkin valvontajärjetelmän käyttöä
+  
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Lemmikki petcapsulessa
+  * rooli 2	Petcapsulen oma palvelin
+  * rooli 3	Petcapsulen ja lemmikin omistaja
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
-
+  * Petcapsule järjestelmään on sisäänrakennettuna erilaisia sensoreita, mikrofoni ja kamera. Petcapsule on yhteydessä yrityksen palvelimiin ja näihin palvelimiin asiakas ottaa tarvittaessa yhteyttä. 	
+  * Petcapsuleen on mahdollista ottaa käyttöön default asetukset tai määrittää advanced settingseissä tietyt parametrit, joilla petcapsule ottaa yhteyttä asiakkaan matkapuhelimeen (joko appsin kautta tai tekstiviestillä riippuen asiakkaan määrittämistä asetuksista) 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 1	Lämpötila-anturi huomaa lämpötilan laskevan annettujen parametrien alle, samalla eläin alkaa pitämään meteliä
+  * 2	Petcapsulen palvelimelta lähtee viesti asiakkaan matkapuhelimeen. "Petcapsulen lämpötila on laskenut xx asteeseen, haluatko avata videoyhteyden?"
+  * 3	Asiakas avaa videoyhteyden matkapuhelimellaan ja tarkistaa tilanteen
+  * 4	Mikäli jotain ongelmaa on havaittavissa, asiakas voi joko säätää lisälaitteita tai kutsua paikalle Petcapsule hoitajan
 
 ### Poikkeukset
  
    * P1	
+Sensoreiden kalibrointi on virheellinen ja vaikka olosuhteet muuttuvat, sensorit eivät havaitse sitä. Eläin kärsii.
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
+   * P2	
+Puhelin on asetettu pois päältä tai verkko on huono, eikä yhteyttä voida muodostaa. Eläin kärsii itsekseen.
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
+   * P3
+Kaikki toimii täydellisesti, mutta hoitaja on jurrissa, eikä pysty toimimaan. Eläin kärsii.
 
-  * P2	
+   * P4 
+Laitteisto on mennyt oikosulkuun ja sulaketauluun säästösyistä asennettu naula polttaa koko talon.
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Mikäli kaikki menee suunnitelmien mukaisesti, eläin on turvallisessa ja lämpöisessä ympäristössä hyvinvoivana.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
-
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+### Käyttötiheys	
+Laitteisto tarkistaa esimerkiksi kerran pari minuutissa. Mikrofoni voi tarkkailla lemmikkiä tarvittaessa jatkuvasti
