@@ -20,32 +20,31 @@ Käyttötapauksen tavoitteena on tutkia häkin valvontaa hieman eri tilanteissa.
 
 ### Esitiedot/ehdot	
 
-  * Petcapsule järjestelmään on sisäänrakennettuna erilaisia sensoreita, mikrofoni ja kamera. Petcapsule on yhteydessä yrityksen palvelimiin ja näihin palvelimiin asiakas ottaa tarvittaessa yhteyttä. 	
+  * Petcapsule järjestelmään on sisäänrakennettuna erilaisia sensoreita, mikrofoni ja kamera. Petcapsule on yhteydessä yrityksen palvelimiin ja näihin palvelimiin asiakas ottaa tarvittaessa yhteyttä. 
   * Petcapsuleen on mahdollista ottaa käyttöön default asetukset tai määrittää advanced settingseissä tietyt parametrit, joilla petcapsule ottaa yhteyttä asiakkaan matkapuhelimeen (joko appsin kautta tai tekstiviestillä riippuen asiakkaan määrittämistä asetuksista) 
 ### Käyttötapauksen kuvaus
 
-  * 1	Lämpötila-anturi huomaa lämpötilan laskevan annettujen parametrien alle, samalla eläin alkaa pitämään meteliä
-  * 2	Petcapsulen palvelimelta lähtee viesti asiakkaan matkapuhelimeen. "Petcapsulen lämpötila on laskenut xx asteeseen, haluatko avata videoyhteyden?"
-  * 3	Asiakas avaa videoyhteyden matkapuhelimellaan ja tarkistaa tilanteen
-  * 4	Mikäli jotain ongelmaa on havaittavissa, asiakas voi joko säätää lisälaitteita tai kutsua paikalle Petcapsule hoitajan
+  * 1	Lemmikin omistaja on matkalla ja huomaa ikävöivänsä lemmikkiään. Omistaja päättää ottaa yhteyttä Petcapsuleensa
+  * 2	Omistaja avaa matkapuhelinsovelluksensa, joka ottaa yhteyttä Petcapsule palvelimiin
+  * 3	Videokuva ilmestyy puhelimen ruudulle
+  * 4	Omistaja on saanut ikävänsä tyydytettyä
 
 ### Poikkeukset
  
    * P1	
-Sensoreiden kalibrointi on virheellinen ja vaikka olosuhteet muuttuvat, sensorit eivät havaitse sitä. Eläin kärsii.
-
+Palvelin on nurin, yhteyttä ei muodosteta ja omistaja panikoi.
    * P2	
-Puhelin on asetettu pois päältä tai verkko on huono, eikä yhteyttä voida muodostaa. Eläin kärsii itsekseen.
+Lemmikki on syönyt petcapsulen kameran ja yhteys muodostuu, vaikkei mitään näykään.
 
    * P3
-Kaikki toimii täydellisesti, mutta hoitaja on jurrissa, eikä pysty toimimaan. Eläin kärsii.
+Omistaja on puhelinverkkojen ulkopuolella, eikä yhteyttä voida muodostaa
 
    * P4 
 Laitteisto on mennyt oikosulkuun ja sulaketauluun säästösyistä asennettu naula polttaa koko talon.
 	
 ### Lopputulos	
 
-Mikäli kaikki menee suunnitelmien mukaisesti, eläin on turvallisessa ja lämpöisessä ympäristössä hyvinvoivana.
+Jos kaikki menee putkeen, omistaja on saanut ikävänsä tyydytettyä.
 
 ### Käyttötiheys	
-Laitteisto tarkistaa esimerkiksi kerran pari minuutissa. Mikrofoni voi tarkkailla lemmikkiä tarvittaessa jatkuvasti
+Omistaja tarkkailee lemmikkiään ehkä muutaman kerran päivässä.
