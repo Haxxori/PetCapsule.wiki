@@ -28,22 +28,22 @@ Alkuperäinen lähde: wikipedia.org
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
   * rooli 1	Käyttäjä	Luku- ja kirjoitusoikeudet
-  * rooli 2	Vastaanottaja	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 2	Lemmikki	Luku- ja kirjoitusoikeudet
+  * rooli 3	Tietokanta	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Järjestelmässä on valmiiksi linkitetty kännykkä tietokannan kanssa ja rekisteröinti on myös tehty valmiiksi.	
+  * Käyttäjä on kirjautunut järjestelmään omilla tunnuksillaan. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 1	Esim. Käyttäjä avaa kännykkä sovelluksen. Automaattinen kirjautuminen mikä muistaa käyttäjän laitteen.
+  * 2	Esim. Järjestelmä tarkistaa että käyttäjä vastaa tietokannassa olevia tietoja
+  * 3   Esim. Yhteys luodaan boxin ja kännykän välillä
+  * 4   Esim. Kun yhteys katkaistaan se katkeaa kännykän ja palvelimen välillä.
+  
+
 
 ### Poikkeukset
  
