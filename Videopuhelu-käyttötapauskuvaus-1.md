@@ -28,7 +28,7 @@ Alkuperäinen lähde: wikipedia.org
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
   * rooli 1	Käyttäjä	Luku- ja kirjoitusoikeudet
-  * rooli 2	Lemmikki	Luku- ja kirjoitusoikeudet
+  * rooli 2	Lemmikki	
   * rooli 3	Tietokanta	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
@@ -49,7 +49,8 @@ Alkuperäinen lähde: wikipedia.org
  
    * P1	
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
+Esim. P1 Internet yhteys katkeaa, videopuhelu on muodostettu VOIPin kautta ja se pyrkii saamaan sen mahdollisimman nopeasti takaisin päälle. Tietyn ajan jälkeen jos puhelua ei olla voitu jatkaa se katkaistaan automaattisesti.
+
 HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
 Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
 
@@ -67,6 +68,6 @@ v3
 
 ### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
-Esim. Muutoksia tehdään n.100/päivässä
+Esim. Muutoksia tehdään n.2/päivässä
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
