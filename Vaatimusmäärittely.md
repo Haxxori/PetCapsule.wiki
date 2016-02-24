@@ -2,13 +2,10 @@
 
 Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
 
-tv:NarsuMan
-
-
 
 ## Petcapsule-palvelun vaatimusmäärittely
 
-Dokumentin versionumero 1.0
+Dokumentin versionumero 0.8
 
 ### Materiaalin luokittelu
 
@@ -104,7 +101,6 @@ Tunnistetut asiakasprofiilit
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
 
 ## Palvelun osa-aluejako (Service Domain areas)
