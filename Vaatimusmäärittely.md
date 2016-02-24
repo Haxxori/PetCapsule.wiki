@@ -41,7 +41,6 @@ Sisällysluettelo tulee päivittymään projektin edetessä
 
 ### Toimittaja
 
-  * BeeOne
   * Timo Hentunen, Vili-Akseli Jetsu ja Markus Hänninen
 
 ### Aikataulu
@@ -109,17 +108,17 @@ Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+  * Työpöytäversio/nettisivu
+  * Mobiiliversio(appi)
+  * Kenttäversio(boxin oma käyttöliittymä)
 
 ohjelmiston osa-alueita/lohkoja?
 
-  * Hallintapaneeli ?
+  * Hallintapaneeli
   * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Käyttöliittymät
+  * Autentikointi
+  * Laskutus???
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
@@ -127,9 +126,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
 * Blue Print-kuva ?
-
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
@@ -138,9 +135,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
-* lorem ipsum
 * Blue Print-kuva ?
-
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
@@ -329,17 +324,9 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 ### Priorisointi 
 
-
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-
 ## Standardit ja lähteet
-
-  * ISTQB
-  * IPMA
-  * etc..
-
-
 
 # Lähteet
 
