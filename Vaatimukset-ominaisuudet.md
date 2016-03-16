@@ -27,3 +27,6 @@
 * Videostreamin tallennusmahdollisuus
 * Useamman laitteen rekisteröinti mahdollista yhdelle käyttäjälle
 * Pinottavat yksiköt
+* Yhteyden tarkistus sovelluksella
+* Asetuksien säätäminen sovelluksella
+
