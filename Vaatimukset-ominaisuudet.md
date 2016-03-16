@@ -29,4 +29,6 @@
 * Pinottavat yksiköt
 * Yhteyden tarkistus sovelluksella
 * Asetuksien säätäminen sovelluksella
-
+* Mahdollisuus valita useammasta lemmikistä, kelle soittaa
+* Mahdollisuus ottaa kuvia ja videoita
+* Mahdollisuus offline-käyttöön
