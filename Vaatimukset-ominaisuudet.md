@@ -20,7 +20,7 @@
 * Yksikössä on oltava renkaat alla, liikuttamisen helpottamiseksi
 * Yhteyden muodostaminen saa kestää maksimissaan 30 sekuntia
 * Sensoreihin mahdollista asettaa hälytysrajat
-* Mikäli hälytysrajat ylittyy, Petcapsule-yksikkö 
+* Mikäli hälytysrajat ylittyy, Petcapsule-yksikkö yhdistää puhelun rekisteröidylle käyttäjälle
 
 # Ominaisuudet:
 * Rekisteröityminen puhelimella ja tietokoneella (sovelluksen tai verkkosivujen avulla)
