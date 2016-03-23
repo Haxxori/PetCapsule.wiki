@@ -10,12 +10,12 @@
 
 ### Testin kuvaus
 
-esim: Testin tarkoitus on katsoa että softa pystyy uudelleen yhdistämään palvelimelle jos jostain syystä yhteys katkeaa. Jos jostain syystä yhteyttä ei saada aikaisiksi, ohjelmaa voidaan käyttää myös offline tilassa.
+Testin tarkoitus on katsoa että softa pystyy uudelleen yhdistämään palvelimelle jos jostain syystä yhteys katkeaa. Jos jostain syystä yhteyttä ei saada aikaisiksi, ohjelmaa voidaan käyttää myös offline tilassa.
 
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Tarkistetaan että uudelleen kytkentä toimii automaattisesti ja pyrkii yhdistämään palvelimeen 30 sekunnin aikana. Jos yhteyttä ei saada luotua, voidaan käyttää offline tilaa ja ohjelma pyrkii taustalla ottamaan yhteyden palvelimeen, muuta käyttöä haittaamatta.
 
 ### Linkit
 
@@ -38,14 +38,14 @@ Toista seuraavat testiaskeleet ohjelmalle
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * * Näyttö ei saa vilkkua uudelleen kytkennän aikana
+ * * Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat. Aika tiedot haetaan palvelimelta.
+ * *  
 
 ### Testin lopputilanne (End-State)
 
 esim.
- - Jokainen kirjaantuminen onnistui
+ - Jokainen uudelleen kytkentä onnistuu jos verkko on vain saatavilla.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
