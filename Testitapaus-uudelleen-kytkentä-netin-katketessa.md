@@ -19,21 +19,21 @@ esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumise
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [REQID10202]() Ohjelma kykenee uudelleen kytkemään itsensä automaattisesti jos yhteys katkeaa   
   * Käyttötapaus: [UC12345]()
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Palvelu saavutettavissa, katkaistaan yhteys palvelimelle manuaalisesti, tarkastetaan paljonko aikaa kuluu uudelleen kytkennässä
 
 ### Testiaskeleet (Test Steps)
 
 esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+Toista seuraavat testiaskeleet ohjelmalle
+ 1. kirjaudu sisään
+ 2. katkaise yhteys
+ 3. anna ohjelman uudelleen kytkeä itsensä jos palvelu on tavoitettavissa, jos ei ajetaan offline tilaan.
 
 ### Huomioitava testin aikana
 
