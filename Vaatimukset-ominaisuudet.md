@@ -18,6 +18,9 @@
 * Uuden keskusyksikön päivitysmahdollisuus
 * Liikenteen täytyy olla salattua (pankkikorttien tiedot yms.)
 * Yksikössä on oltava renkaat alla, liikuttamisen helpottamiseksi
+* Yhteyden muodostaminen saa kestää maksimissaan 30 sekuntia
+* Sensoreihin mahdollista asettaa hälytysrajat
+* Mikäli hälytysrajat ylittyy, Petcapsule-yksikkö 
 
 # Ominaisuudet:
 * Rekisteröityminen puhelimella ja tietokoneella (sovelluksen tai verkkosivujen avulla)
