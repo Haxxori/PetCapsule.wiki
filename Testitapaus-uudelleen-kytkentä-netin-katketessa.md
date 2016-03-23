@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : Uudelleen kytkentä yhteyden katketessa
 
   * Testitapauksen suunnittelija: Haxxori
   * Testitapauksen hyväksyjä: 
