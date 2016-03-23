@@ -1,5 +1,5 @@
 # Vaatimuslista
-* Laitteen on oltava käyttövalmis 3:ssä minuutissa käynnistämisestä
+* Laitteen on oltava käyttövalmis yhdessä (1) minuutissa käynnistämisestä
 * Pitää olla Wifi-yhteys
 * Mahdollisuus mobiiliverkkoyhteydelle
 * Kamera pitää olla vakiona jokaisessa laitteessa
@@ -16,8 +16,12 @@
 * Salattu yhteys videopuheluita varten
 * Modulaarinen rakenne
 * Uuden keskusyksikön päivitysmahdollisuus
+* Liikenteen täytyy olla salattua (pankkikorttien tiedot yms.)
+* Yksikössä on oltava renkaat alla, liikuttamisen helpottamiseksi
 
 # Ominaisuudet:
+* Rekisteröityminen puhelimella ja tietokoneella (sovelluksen tai verkkosivujen avulla)
+* Rekisteröinti mahdollista google- ja facebook-tunnuksilla
 * videopuheluissa on uudelleensoitto ominaisuus jos yhteyskatkeaa.
 * Mahdollisuus käynnistää videopuhelu etänä
 * Lisälaitteiden kytkentä mahdollisuus 
@@ -32,3 +36,6 @@
 * Mahdollisuus valita useammasta lemmikistä, kelle soittaa
 * Mahdollisuus ottaa kuvia ja videoita
 * Mahdollisuus offline-käyttöön
+* Sovelluksen sisäinen kauppa(?)
+* Suojauspäivityksien lataaminen automaattinen
+* 
