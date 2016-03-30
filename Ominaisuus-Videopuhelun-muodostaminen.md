@@ -1,8 +1,7 @@
 # Ominaisuus Videopuhelun muodostaminen
 
 * Ominaisuuden vastuuhenkilö: Timo Hentunen
-* Status (Ehdotus/Hyväksytty/Hylätty)
-
+* Status Hyväksytty
 ### Kuvaus
 
 Pet Capsuleen tulee pystyä muodostamanaan videopuhelu yhteys, jolloin asiakas voi nähdä lemmikkinsä.
