@@ -24,20 +24,19 @@ Sisällysluettelo tulee päivittymään projektin edetessä
 ## Johdatus
 
   * Tämän dokumentin tavoitteena on on toimia vaatimusmäärittelynä Petcapsule-laitteistolle 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * On oleellista ymmärtää, että vaatimusmäärittely-dokumentti tulee muuttumaan työn edetessä
+  * Vaatimusmäärittely liittyy Ohjelmistosuunnittelu ja testaus kurssin ryhmätyöhön.
+  * Tämän dokumentin sisältö tulee muuttumaan kurssin aikana oleellisesti.
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? Petcapsule-järjestelmä takaa asiakkaalle mahdollisuuden seurailla rakkaan lemmikkinsä tekemisiä, vaikkei itse pystyisikään olemaan paikalla. Lisälaitteiden avulla mahdollistetaan myös esimerkiksi herkkujen antaminen ja kaksisuuntaiset videopuhelut.
+  * Petcapsule-järjestelmä takaa asiakkaalle mahdollisuuden seurailla rakkaan lemmikkinsä tekemisiä, vaikkei itse pystyisikään olemaan paikalla. Lisälaitteiden avulla mahdollistetaan myös esimerkiksi herkkujen antaminen ja kaksisuuntaiset videopuhelut.
 * Potentiaalisia tilaajia ovat lähes kaikki lemmikkien omistajat, hamsterista hirveen. Erityinen kohderyhmä on paljon matkustelevat ja ihmiset jotka eivät syystä tai toisesta pysty olemaan eläinystäviensä kanssa.  
 * Jamppa K. Ukka on joutunut olemaan vuodepotilaana jo jonkin aikaa. Petcapsule-järjestelmän ansiosta hän kykenee olemaan yhteydessä fretteihinsä. Niiden seikkailuiden seuraaminen kannettavalta tietokoneelta piristää hänen myrkytyksestä johtuvaa sairausaikaansa.
 
 ### Tilaaja
 
   * Petcapsule Oy, yhteyshenkilönä Narsuman
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  
 
 ### Toimittaja
 
@@ -46,14 +45,14 @@ Sisällysluettelo tulee päivittymään projektin edetessä
 ### Aikataulu
 
   * Projektin suunnittelu on tarkoitus toteuttaa kevään 2016 aikana
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
+  
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Profiiliasiakastapaamiset | 1.2.2016 | 12.2.2016 |  | P3 |
+| Sidosryhmä tapaaminen | 13.2.2016 | |  | P4 |
+| Esi-katselmointi | 29.3.2016 | |  | P1 |
+| Vaatimusmäärittely luovutetaan | 6.4.2016 | 6.4.2016 |  | P1 |
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
