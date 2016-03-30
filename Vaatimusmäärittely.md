@@ -13,7 +13,7 @@ Julkinen
 
 ### Oikeudet
 
-Tämän dokumentin omistaa ryhmä B1, eli Timo Hentunen, Vili-Akseli Jetsu ja Markus Hänninen
+Tämän dokumentin omistaa ryhmä B1, eli Timo Hentunen ja Markus Hänninen
 
 
 ## Sisältö
@@ -41,7 +41,7 @@ Sisällysluettelo tulee päivittymään projektin edetessä
 
 ### Toimittaja
 
-  * Timo Hentunen, Vili-Akseli Jetsu ja Markus Hänninen
+  * Timo Hentunen ja Markus Hänninen
 
 ### Aikataulu
 
