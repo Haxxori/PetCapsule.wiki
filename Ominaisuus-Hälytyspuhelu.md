@@ -19,7 +19,8 @@ Petcapsule-yksikköön kuuluviin antureihin on mahdollista asettaa raja-arvot, j
 
 ### Käyttöliittymänäkymä/mock
 
-![Petcapsulen käyttöliittymä (puhelin)](https://www.fluidui.com/editor/live/preview/p_528b152c90ca5739466356abfc7029d0.1459332086739)
+[Petcapsule mockup](https://www.fluidui.com/editor/live/preview/p_528b152c90ca5739466356abfc7029d0.1459332086739)
+
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
