@@ -123,14 +123,25 @@ ohjelmiston osa-alueita/lohkoja?
 * Blueprintissä käydään läpite tuotteen hankinta ja rekisteröinti ilman ongelmatilanteita
 * [Hankinta ja rekisteröinti](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Tuotteen-hankinta-ja-rekister%C3%B6inti-(helppo))
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku Hankinta ja rekisteröinti (vaikea) 
 
-* lorem ipsum
-* Blue Print-kuva ?
+* Blueprintissä käydään läpite tuotteen hankinta ja rekisteröinti kun joudutaan turvautumaan helpdeskiin.
+* [Hankinta ja rekisteröinti](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Tuotteen-hankinta-ja-rekister%C3%B6inti-(vaikea))
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku Lisälaitteen ohjaus
 
-* Blue Print-kuva ?
+* Asiakas haluaa antaa herkkuja elikolle, jolloin yhteys muodostetaan palvelimen kautta capsuleen ja lisälaite aktivoituu.
+* [Lisälaitteen ohjaus](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Pet-Capsule-lis%C3%A4laitteen-ohjaus)
+
+### Asiakaspolku Häkin valvonta 
+
+* Capsule ilmoittaa appille/käyttöjärjestelmälle lämpötilan muutoksista.
+* [Häkin valvonta](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Pet-Capsule-h%C3%A4kin-valvonta)
+
+### Asiakaspolku Videopuhelun muodostaminen
+
+* Asiakas haluaa ottaa videoyhteyden capsuleen ja yhteys muodostetaan palvelimen välityksellä Voip:na.
+* [Videopuhelu](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Skenaario-videopuhelu)
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
@@ -219,4 +230,3 @@ ohjelmiston osa-alueita/lohkoja?
   * Pet Capsulen tulee olla käytettävissä missäpäin tahansa maailmaa. 
   * Asiakkaan toiveet ?
   * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
-
