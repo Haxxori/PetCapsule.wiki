@@ -1,23 +1,7 @@
-Käyttötapauskuvaus-pohja
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
-
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
-
-
 ## KÄYTTÖTAPAUS Videopuhelun muodostaminen 1
 
 Käyttäjä muodostaa videopuhelun kännykkä appin kautta
 
-## Kuva
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
 
 ###Laatija	Timo hentunen.
 
@@ -51,12 +35,7 @@ Alkuperäinen lähde: wikipedia.org
 
 Esim. P1 Internet yhteys katkeaa, videopuhelu on muodostettu VOIPin kautta ja se pyrkii saamaan sen mahdollisimman nopeasti takaisin päälle. Tietyn ajan jälkeen jos puhelua ei olla voitu jatkaa se katkaistaan automaattisesti.
 
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
 	
 ### Lopputulos	
 
