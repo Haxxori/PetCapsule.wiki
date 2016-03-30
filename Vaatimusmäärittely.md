@@ -118,9 +118,10 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+### Asiakaspolku Hankinta ja rekisteröinti (helppo) 
 
-* Blue Print-kuva ?
+* Blueprintissä käydään läpite tuotteen hankinta ja rekisteröinti ilman ongelmatilanteita
+* [Hankinta ja rekisteröinti](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Tuotteen-hankinta-ja-rekister%C3%B6inti-(helppo))
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
