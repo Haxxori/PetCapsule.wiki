@@ -140,10 +140,10 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 1
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * [Videopuhelu](https://github.com/Haxxori/PetCapsule/wiki/Ominaisuus-Videopuhelun-muodostaminen)
+  * Videopuhelun muodostamiseen ei saa kulua 25s kauemmin aikaa.
   * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * 
 
 ### Ominaisuus 2
 
@@ -176,7 +176,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Videopuhelu](* [Videopuhelu](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapauskuvaus--Videopuhelu-1)
+   * [Videopuhelu](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapauskuvaus--Videopuhelu-1)
 
 ### Käyttötapaus 2
 
