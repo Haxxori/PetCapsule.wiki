@@ -39,14 +39,13 @@ Esim. P1 Internet yhteys katkeaa, videopuhelu on muodostettu VOIPin kautta ja se
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
+Asiakas kirjautuu sisään ja tiedot haetaan automaattisesti palvelimelta. Tämän jälkeen asiakas haluaa ottaa videoyhteyden pet capsuleen, soittamiseen ei saa kulua aikaa enempää kuin 30s. Yhteyden muodostuttua videokuva ilmestyy capsulen ja appin/tietokoneen välille.
+
 v2	
 v3	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys	
 
-Esim. Muutoksia tehdään n.2/päivässä
+Yhteyksiä luodaan oletettavasti kerran päivässä.
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+### Muuta	
