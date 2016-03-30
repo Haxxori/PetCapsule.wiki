@@ -20,7 +20,7 @@ Pet Capsuleen tulee pystyä muodostamanaan videopuhelu yhteys, jolloin asiakas v
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![Videopuhelun muodostaminen](https://www.fluidui.com/editor/live/preview/p_c6e731cf0ad73ab3e0a6f2057e95464d.1459333631040)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
