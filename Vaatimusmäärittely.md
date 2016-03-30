@@ -147,7 +147,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 2
 
-  * Kuvaus
+  * [Hälytyspuhelu](https://github.com/Haxxori/PetCapsule/wiki/Ominaisuus-Hälytyspuhelu)
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
