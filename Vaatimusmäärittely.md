@@ -176,7 +176,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Videopuhelu](* [Videopuhelu](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapauskuvaus--Videopuhelu-1)
 
 ### Käyttötapaus 2
 
