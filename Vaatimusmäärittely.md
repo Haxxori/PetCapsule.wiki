@@ -1,6 +1,6 @@
 # Dokumentista
 
-Tämä dokumentti on luotu sitä varten että ryhmän jäsenet pysyvät ajantasalla mitä on ja tullaan tekemään.
+Tämä dokumentti on luotu sitä varten että ryhmän jäsenet pysyvät ajantasalla ja pystytään esittelemään asiakkaalle tuote helposti.
 
 
 ## Petcapsule-palvelun vaatimusmäärittely
@@ -141,20 +141,20 @@ ohjelmiston osa-alueita/lohkoja?
 ### Ominaisuus 1
 
   * [Videopuhelu](https://github.com/Haxxori/PetCapsule/wiki/Ominaisuus-Videopuhelun-muodostaminen)
+  * Asiakas pystyy muodostamaan videopuhelun Pet Capsulen kanssa.
   * Videopuhelun muodostamiseen ei saa kulua 25s kauemmin aikaa.
-  * UI-Näkymä ?
+  * [videopuhelu Mockup](https://www.fluidui.com/editor/live/preview/p_c6e731cf0ad73ab3e0a6f2057e95464d.1459333631040)
   * 
 
 ### Ominaisuus 2
 
   * [Hälytyspuhelu](https://github.com/Haxxori/PetCapsule/wiki/Ominaisuus-Hälytyspuhelu)
   * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
 ### Ominaisuus 3
 
-  * Kuvaus
+  * [Rekisteröinti ja aktivointi](https://github.com/Haxxori/PetCapsule/wiki/Ominaisuus-rekisteröinti)
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Prototyyppi näkymä?
@@ -162,11 +162,11 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 4
 
-  * Kuvaus
+  * [Uudelleen yhdistäminen automaattisesti](https://github.com/Haxxori/PetCapsule/wiki/Ominaisuus-rekisteröinti)
   * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * [Reconnecting](https://www.fluidui.com/editor/live/preview/p_W9WtZt3r3QPyqQZd2D1uDV0MkgVKoOTz.1459333899053)
+  * Testattaessa on huomioitava että uudelleen kytkennässä ei saa kulua liikaa aikaa(30s), jos aikarajan yli mennään niin laitetta on voitava käyttää offline-tilassa. 
+  * Laitteen on pyrittävä koitaa saada taustalla toimiessaan yhteyttä ilman että se häiritsee asiakkaan muuta toimintaa.
 
 ## Käyttötapaukset
 
