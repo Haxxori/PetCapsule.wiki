@@ -31,7 +31,7 @@ Pet Capsuleen tulee pystyä muodostamanaan videopuhelu yhteys, jolloin asiakas v
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Puhelun muodostaminen ei saa kestää 30s pidempään.
-* 
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -41,7 +41,7 @@ Pet Capsuleen tulee pystyä muodostamanaan videopuhelu yhteys, jolloin asiakas v
 ### Testauksessa huomioitavaa:
 
 * Videopuhelu ominaisuutta pitää testata tarpeeksi monta kertaa että yhteys on varma ja turvallinen
-* 
 
 
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 
