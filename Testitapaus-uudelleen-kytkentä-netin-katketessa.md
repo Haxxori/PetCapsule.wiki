@@ -51,3 +51,5 @@ esim.
 
 PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
 FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
