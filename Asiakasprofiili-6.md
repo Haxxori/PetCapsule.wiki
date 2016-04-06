@@ -13,3 +13,5 @@ Mahdollinen Pet Capsule-käyttäjä
 ### Välineet ja vehkeet:
 
 HoundDog-tutkapanta ja puhelin aplikaatio (Android)
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
