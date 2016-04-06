@@ -23,9 +23,7 @@ Sisällysluettelo tulee päivittymään projektin edetessä
 
 ## Johdatus
 
-  * Tämän dokumentin tavoitteena on on toimia vaatimusmäärittelynä Petcapsule-laitteistolle 
-  * Vaatimusmäärittely liittyy Ohjelmistosuunnittelu ja testaus kurssin ryhmätyöhön.
-  * Tämän dokumentin sisältö tulee muuttumaan kurssin aikana oleellisesti.
+  * Saimme Ohjelmistosuunnittelu ja testaus-kurssilla tehtäväksi luoda ja huolehtia PetCapsule Wikistä. Tämän harjoitustyön tarkoitus on valmistaa meitä tulevaisuuden työpaikkoja varten versiohallinnan ja repositioiden käyttämisen avulla. Tämä dokumentti toimii projektin vaatimusmäärittelynä. 
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
