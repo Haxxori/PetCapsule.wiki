@@ -21,3 +21,5 @@ Viranomainen
 ### Välineet ja vehkeet:
 
 Käytössä yleensä kannettava tietokone (PC)
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
