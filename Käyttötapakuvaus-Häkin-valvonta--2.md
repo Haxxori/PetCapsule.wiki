@@ -1,6 +1,6 @@
 
 
-## KÄYTTÖTAPAUS HÄKIN VALVONTA 1
+## KÄYTTÖTAPAUS HÄKIN VALVONTA 2
 
 Käyttötapauksen tavoitteena on tutkia häkin valvontaa hieman eri tilanteissa. Ensimmäinen käyttötapakuvaus perustuu sensoreilta saapuvan datan perusteella muodostettavaan videoyhteyteen omistajalle. 
 
