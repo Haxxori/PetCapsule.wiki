@@ -118,26 +118,31 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku Hankinta ja rekisteröinti (helppo) 
 
-* Blueprintissä käydään läpite tuotteen hankinta ja rekisteröinti ilman ongelmatilanteita
+* Simo Selin on todella kiinnostunut uudesta teknologiasta ja haluaa olla ajantasalla. Myös eläimet ovat lähellä hänen sydäntään. Hän haluaakin yhdistää nämä kaksi kiinnostuksen kohdettaan.
+* Blueprintissä käydään läpi tuotteen hankinta ja rekisteröinti ilman ongelmatilanteita
 * [Hankinta ja rekisteröinti](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Tuotteen-hankinta-ja-rekister%C3%B6inti-(helppo))
 
 ### Asiakaspolku Hankinta ja rekisteröinti (vaikea) 
 
-* Blueprintissä käydään läpite tuotteen hankinta ja rekisteröinti kun joudutaan turvautumaan helpdeskiin.
+* Kalervo Pursu haluaa apua tuotteensa käyttöönottoon erinäisistä sairauksista johtuen.
+* Blueprintissä käydään läpi tuotteen hankinta ja rekisteröinti kun joudutaan turvautumaan helpdeskiin.
 * [Hankinta ja rekisteröinti](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Tuotteen-hankinta-ja-rekister%C3%B6inti-(vaikea))
 
 ### Asiakaspolku Lisälaitteen ohjaus
 
+* Jamppa K. Ukka on vuodepotilaana, mutta haluaa siitä huolimatta hemmotella lemmikkejään.  
 * Asiakas haluaa antaa herkkuja elikolle, jolloin yhteys muodostetaan palvelimen kautta capsuleen ja lisälaite aktivoituu.
 * [Lisälaitteen ohjaus](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Pet-Capsule-lis%C3%A4laitteen-ohjaus)
 
 ### Asiakaspolku Häkin valvonta 
 
+* Jarno Purnu, tekniikan edelläkävijä, tahtoo automatisoida myös lemmikkiensä hoitamista, koska hän matkustelee usein. 
 * Capsule ilmoittaa appille/käyttöjärjestelmälle lämpötilan muutoksista.
 * [Häkin valvonta](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Pet-Capsule-h%C3%A4kin-valvonta)
 
 ### Asiakaspolku Videopuhelun muodostaminen
 
+* Elisa Avanto hoitaa usein lapsenlapsiensa lemmikkejä. Lapsenlapset haluavat nähdä lemmikkejään myös niiden ollessa hoidossa isoäidin luona. 
 * Asiakas haluaa ottaa videoyhteyden capsuleen ja yhteys muodostetaan palvelimen välityksellä Voip:na.
 * [Videopuhelu](https://github.com/Haxxori/PetCapsule/wiki/Blueprint-Skenaario-videopuhelu)
 
@@ -246,5 +251,4 @@ ohjelmiston osa-alueita/lohkoja?
 |VAL0205| Kahdennetut palvelimet | Stabiilisuus |  "ASAP"-tuotantotiimi | P3 |
 |VAL0206| Suojauspäivitysten lataaminen automaattisesti | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
 |VAL0207| Lisälaitteiden Plug & Play rakenne | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
-
 
