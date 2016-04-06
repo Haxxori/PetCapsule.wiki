@@ -49,3 +49,5 @@ Toista seuraavat testiaskeleet sovelluksella ja verkkosivuilla, sekä puhelimell
 
 PASS Rekisteröityminen onnistui
 FAIL Rekisteröityminen ei onnistunut
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
