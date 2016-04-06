@@ -40,3 +40,5 @@ Asiakkaan tiedot on rekisteröity järjestelmään, käyttäjätunnus on luotu j
 
 ### Käyttötiheys	
 Rekisteröinti ja aktivointi tehdään yhdelle Petcapsulelle oletuksena vain kerran käyttöönotto vaiheessa
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
