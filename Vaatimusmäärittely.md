@@ -184,15 +184,15 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Häkin valvonta 1](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapakuvaus-H%C3%A4kin-valvonta--1)
 
 ### Käyttötapaus 3
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Häkin valvonta 2](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapakuvaus-H%C3%A4kin-valvonta--2)
 
 ### Käyttötapaus 4
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Käyttöönontto ja aktivointi](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapakuvaus-K%C3%A4ytt%C3%B6%C3%B6notto-ja-aktivointi)
 
 
 
