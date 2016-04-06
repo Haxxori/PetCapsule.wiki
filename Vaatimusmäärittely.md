@@ -196,7 +196,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Yleiset vaatimukset (Functional Requirements)
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
+  * [Tässä linkki listattuihin vaatimuksiin/ominaisuuksiin](https://github.com/Haxxori/PetCapsule/wiki/Vaatimukset-Ominaisuudet)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
