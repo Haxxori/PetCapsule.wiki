@@ -18,3 +18,5 @@ Mahdollinen PetCapsule-asiakas
 ### Välineet ja vehkeet:
 
 Vehkeet kunnossa!
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
