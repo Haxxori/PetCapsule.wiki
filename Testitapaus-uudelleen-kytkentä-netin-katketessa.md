@@ -38,18 +38,15 @@ Toista seuraavat testiaskeleet ohjelmalle
 ### Huomioitava testin aikana
 
 esim
- * * Näyttö ei saa vilkkua uudelleen kytkennän aikana
- * * Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat. Aika tiedot haetaan palvelimelta.
- * *  
+ *  Näyttö ei saa vilkkua uudelleen kytkennän aikana
+ *  Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat. Aika tiedot haetaan palvelimelta.
+ 
 
 ### Testin lopputilanne (End-State)
 
 esim.
  - Jokainen uudelleen kytkentä onnistuu jos verkko on vain saatavilla.
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
 
 [Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
