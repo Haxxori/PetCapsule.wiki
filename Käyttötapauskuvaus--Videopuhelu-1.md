@@ -38,12 +38,10 @@ Käyttäjä muodostaa videopuhelun kännykkä appin kautta
 ### Lopputulos	
 
 Asiakas kirjautuu sisään ja tiedot haetaan automaattisesti palvelimelta. Tämän jälkeen asiakas haluaa ottaa videoyhteyden pet capsuleen, soittamiseen ei saa kulua aikaa enempää kuin 30s. Yhteyden muodostuttua videokuva ilmestyy capsulen ja appin/tietokoneen välille.
-
-v2	
-v3	
+	
 
 ### Käyttötiheys	
 
-Yhteyksiä luodaan oletettavasti kerran päivässä.
+Yhteyksiä luodaan oletettavasti kerran päivässä.	
 
-### Muuta	
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
