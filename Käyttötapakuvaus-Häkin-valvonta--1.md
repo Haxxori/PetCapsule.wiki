@@ -49,3 +49,5 @@ Mikäli kaikki menee suunnitelmien mukaisesti, eläin on turvallisessa ja lämp�
 
 ### Käyttötiheys	
 Laitteisto tarkistaa esimerkiksi kerran pari minuutissa. Mikrofoni voi tarkkailla lemmikkiä tarvittaessa jatkuvasti
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
