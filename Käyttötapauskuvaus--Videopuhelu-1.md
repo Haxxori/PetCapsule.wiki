@@ -31,9 +31,7 @@ Käyttäjä muodostaa videopuhelun kännykkä appin kautta
 
 ### Poikkeukset
  
-   * P1	
-
-Esim. P1 Internet yhteys katkeaa, videopuhelu on muodostettu VOIPin kautta ja se pyrkii saamaan sen mahdollisimman nopeasti takaisin päälle. Tietyn ajan jälkeen jos puhelua ei olla voitu jatkaa se katkaistaan automaattisesti.
+   * P1	Internet yhteys katkeaa, videopuhelu on muodostettu VOIPin kautta ja se pyrkii saamaan sen mahdollisimman nopeasti takaisin päälle. Tietyn ajan jälkeen jos puhelua ei olla voitu jatkaa se katkaistaan automaattisesti.
 
 
 	
