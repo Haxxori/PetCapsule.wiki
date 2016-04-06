@@ -16,3 +16,5 @@ Pet Capsule-palvelun käyttäjä
 ### Välineet ja vehkeet:
 
 Jamppa pysyy käyttämään iPadiä, joka on vuoteen vieressä
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
