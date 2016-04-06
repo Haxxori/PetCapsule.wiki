@@ -221,7 +221,13 @@ ohjelmiston osa-alueita/lohkoja?
 |VAT0009| Rekisteröinti mahdollista google- ja facebook-tunnuksilla | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
 |VAT0010| Sovelluksen sisäinen kauppa | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
 |VAT0011| Lisälaitteiden kytkentä mahdollisuus | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-
+|VAT0012| Videostreamin tallennus mahdollisuus | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0013| Videostreamin jako mahdollisuus | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0014| Useamman laitteen rekisteröinti mahdollista yhdelle tunnukselle | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0015| Mahdollisuus valita useammasta lemmikistä kenelle soittaa | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0016| Yhteyden tarkistus sovelluksella | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0017| Mahdollisuus ottaa kuvia | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0018| Asetusten säätäminen sovelluksella | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 
