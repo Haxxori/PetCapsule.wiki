@@ -15,3 +15,5 @@ Pet Capsule-palvelun väärinkäyttäjä
 ### Välineet ja vehkeet:
 
 I am Avatar!!
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
