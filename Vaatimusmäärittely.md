@@ -175,6 +175,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Käyttötapaukset
 
+![Use Cases](https://www.lucidchart.com/publicSegments/view/64ff8388-e513-49f2-8d31-b859001656a2/image.jpeg)
 
 ### Käyttötapaus 1
 
