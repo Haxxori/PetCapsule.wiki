@@ -198,6 +198,8 @@ ohjelmiston osa-alueita/lohkoja?
 
   * [Tässä linkki listattuihin vaatimuksiin/ominaisuuksiin](https://github.com/Haxxori/PetCapsule/wiki/Vaatimukset-Ominaisuudet)
 
+## PetCapsulen tulee toimia alla merkityissä käyttöjärjestelmissä.
+
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
@@ -208,9 +210,17 @@ ohjelmiston osa-alueita/lohkoja?
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0001| Videopuhelun muodostaminen | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
 |VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
 |VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0004| Internet sivuilla toimiva palvelu | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0005| Matkapuhelimella toimiva sovellus | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0006| Hälytysrajojen konfigurointi | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0007| Hälytyspuhelu | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0008| Rekisteröityminen puhelimella ja tietokoneella | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0009| Rekisteröinti mahdollista google- ja facebook-tunnuksilla | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0010| Sovelluksen sisäinen kauppa | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0011| Lisälaitteiden kytkentä mahdollisuus | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
 
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
@@ -218,8 +228,12 @@ ohjelmiston osa-alueita/lohkoja?
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
+|VAL0201| Palvelun automaattinen uudelleen kytkentä | Stabiilisuus | "ASAP"-tuotantotiimi | P1 |
 |VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
 |VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0204| Yhteys täytyy olla salattu | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0205| Kahdennetut palvelimet | Stabiilisuus |  "ASAP"-tuotantotiimi | P3 |
+|VAL0206| Suojauspäivitysten lataaminen automaattisesti | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0207| Lisälaitteiden Plug & Play rakenne | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
 
 
