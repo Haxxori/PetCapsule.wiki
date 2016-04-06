@@ -183,7 +183,7 @@ ohjelmiston osa-alueita/lohkoja?
 ### Käyttötapaus 2
 
    * [Häkin valvonta 1](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapakuvaus-H%C3%A4kin-valvonta--1)
-
+   * [Häkin valvonnan testitapaus](https://github.com/Haxxori/PetCapsule/wiki/Testitapaus-H%C3%A4kinvalvonta)
 ### Käyttötapaus 3
 
    * [Häkin valvonta 2](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapakuvaus-H%C3%A4kin-valvonta--2)
@@ -191,8 +191,12 @@ ohjelmiston osa-alueita/lohkoja?
 ### Käyttötapaus 4
 
    * [Käyttöönontto ja aktivointi](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapakuvaus-K%C3%A4ytt%C3%B6%C3%B6notto-ja-aktivointi)
+   * [Rekisteröinnin testitapaus](https://github.com/Haxxori/PetCapsule/wiki/Testitapaus-Rekister%C3%B6inti)
 
-
+### Käyttötapaus 5
+   
+   * [Uudelleen kytkentä](https://github.com/Haxxori/PetCapsule/wiki/K%C3%A4ytt%C3%B6tapaus-Uudelleen-yhdist%C3%A4minen)
+   * [Testitapaus uudelleen kytkennästä](https://github.com/Haxxori/PetCapsule/wiki/Testitapaus-uudelleen-kytkent%C3%A4-netin-katketessa)
 
 ## Yleiset vaatimukset (Functional Requirements)
 
