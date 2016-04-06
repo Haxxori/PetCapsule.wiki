@@ -225,8 +225,3 @@ ohjelmiston osa-alueita/lohkoja?
 |VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
 
 
-### Käytettävyys
-
-  * Pet Capsulen tulee olla käytettävissä missäpäin tahansa maailmaa. 
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
