@@ -50,3 +50,5 @@ Yksikkö suoritti soitot onnistuneesti jokaisella muutoksella.
 PASS Yksikkö rekisteröi sensoreiden arvojen muutoksen ja suorittaa soiton
 FAIL Yksikkö ei rekisteröi sensoreiden arvojen muutosta
 FAIL Yksikkö rekisteröi sensoreiden arvojen muutoksen, mutta ei suorita soittoa.
+
+[Takaisin Vaatimusmäärittelyyn](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
