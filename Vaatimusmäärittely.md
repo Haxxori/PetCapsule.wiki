@@ -151,7 +151,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Asiakas pystyy muodostamaan videopuhelun Pet Capsulen kanssa.
   * Videopuhelun muodostamiseen ei saa kulua 25s kauemmin aikaa.
   * [videopuhelu Mockup](https://www.fluidui.com/editor/live/preview/p_c6e731cf0ad73ab3e0a6f2057e95464d.1459333631040)
-  * 
+  
 
 ### Ominaisuus 2
 
